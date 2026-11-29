@@ -1,5 +1,7 @@
 control mouse: tracking.control_toggle()
-control off: user.mouse_sleep()
+control off: 
+    user.mouse_sleep()
+    user.grid_close()
 zoom mouse: tracking.control_zoom_toggle()
 camera overlay: tracking.control_debug_toggle()
 run calibration: tracking.calibrate()

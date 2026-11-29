@@ -150,3 +150,4 @@ test customer: "n54zablj26da"
 test address: "n54zablj26da.cloud.com"
 test administrator: "n54zablj26da.local\\Administrator"
 
+spotlight: key(cmd-space)
